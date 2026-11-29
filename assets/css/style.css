@@ -209,6 +209,11 @@ nav a:hover {
     align-items: center;
 }
 
+.hero-picture {
+    display: block;
+    width: 100%;
+}
+
 .image-placeholder {
     width: 480px;
     height: 480px;
